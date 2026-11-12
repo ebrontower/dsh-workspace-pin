@@ -1,0 +1,46 @@
+{
+  "name": "dsh-workspace-pin",
+  "version": "0.2.0",
+  "description": "Workspace pinning for the DSH sidebar, close to how the built-in session pin works.",
+  "license": "MIT",
+  "author": "eBronTower",
+  "type": "module",
+  "main": "./index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ebrontower/dsh-workspace-pin.git"
+  },
+  "homepage": "https://github.com/ebrontower/dsh-workspace-pin#readme",
+  "bugs": {
+    "url": "https://github.com/ebrontower/dsh-workspace-pin/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.0-rc.1 <0.3.0"
+  },
+  "keywords": ["dsh", "dsh-plugin", "sidebar", "workspace", "pin"],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./client.js": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "README.md", "LICENSE"],
+  "dsh": {
+    "id": "dsh-workspace-pin",
+    "name": "Workspace pin",
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-api-workspace-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}
