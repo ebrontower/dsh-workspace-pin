@@ -4,7 +4,7 @@
  * One feature: pin workspaces to the top of the sidebar, mirroring DSH's own
  * session pin:
  *   - a pin button at the right end of each workspace row, like the native
- *     session row: outline pin on hover = 置顶, filled pin always shown while
+ *     session row: outline pin on hover = 置顶工作区, filled pin always shown while
  *     pinned = click to 取消置顶 (same icons, button class and tooltip as native);
  *   - a "置顶工作区 / 取消置顶工作区" row in the workspace context menu, through
  *     the host context-menu service (same pattern as the native session row);
@@ -44,11 +44,11 @@
         var LOG = "[dsh-workspace-pin]";
         var ZH = {
           "menu.pin": "置顶工作区", "menu.unpin": "取消置顶工作区",
-          "actions.pin": "置顶", "actions.unpin": "取消置顶",
+          "actions.pin": "置顶工作区", "actions.unpin": "取消置顶",
         };
         var EN = {
           "menu.pin": "Pin workspace", "menu.unpin": "Unpin workspace",
-          "actions.pin": "Pin", "actions.unpin": "Unpin",
+          "actions.pin": "Pin workspace", "actions.unpin": "Unpin",
         };
         var PIN_BODY = "M9.96976 1.70572L13.1554 3.93629L10.9019 8.12317L11.5158 11.605L10.7192 12.7427L2.52767 7.00693L3.3243 5.86922L6.80612 5.25528L9.96976 1.70572Z";
         var PIN_NEEDLE = "M6.05285 9.47511C6.27284 9.16094 6.70586 9.08458 7.02003 9.30457C7.3342 9.52455 7.41055 9.95757 7.19057 10.2717L3.98587 14.4708L3.21223 13.9291L6.05285 9.47511Z";
